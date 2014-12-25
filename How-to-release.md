@@ -8,7 +8,7 @@ Make the release in Git and Nexus ("new development version" should be entered
 manually):
 
     mvn clean
-    mvn repease:prepare
+    mvn release:prepare
     mvn release:perform
 
 Update Maven Site documentation:
@@ -16,7 +16,7 @@ Update Maven Site documentation:
     git checkout cm-maven-plugin-3.4.0  # Use the newly released version
     mvn site
     git checkout gh-pages
-    cp -r target/site site/3.4.0  # Use the newly released version
+    cp -r target/site site/3.4.0        # Use the newly released version
     git add site/3.4.0
     git commit -m "Upload site documentation for 3.4.0 release"
     git checkout master
