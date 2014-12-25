@@ -1,1 +1,4 @@
-Welcome to the cm-maven-plugin wiki!
+TOC
+---
+
+ * [How to release](../How-to-release)
