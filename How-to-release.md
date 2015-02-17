@@ -13,13 +13,18 @@ manually):
 
 Update Maven Site documentation:
 
+    git fetch origin
     git checkout cm-maven-plugin-3.4.0  # Use the newly released version
     mvn site
-    git checkout gh-pages
+    git checkout gh-pages 
     cp -r target/site site/3.4.0        # Use the newly released version
     git add site/3.4.0
     git commit -m "Upload site documentation for 3.4.0 release"
+    git push origin gh-pages
     git checkout master
+
+After that Maven site documentation is available at
+`http://griddynamics.github.io/cm-maven-plugin/site/3.4.0`.
 
 Update root [README](../blob/master/README.md):
  * set Maven coordinates to the newly released version
